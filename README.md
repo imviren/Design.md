@@ -1,63 +1,84 @@
 # Design.md
 
-**250+ brand design systems, documented for AI agents and humans.**
+> **250 design system documentation files** — machine-readable tokens + human-readable prose for the world's most recognizable brands.
 
-Each file in this repository captures the design language of a well-known website — colors, typography, spacing, components, and design philosophy — in a format that both AI coding agents (Claude Code, Cursor, Copilot) and humans can read and apply.
+Each `DESIGN.md` file captures a brand's visual language (colors, typography, spacing, components, philosophy) in a dual format that AI coding agents and human designers can both use.
 
-## The Format
-
-Every `DESIGN.md` file follows a dual-format approach:
-
-1. **YAML frontmatter** — Machine-readable design tokens (Google DESIGN.md spec compatible). Declares exact hex values, font stacks, spacing scales, and component properties.
-2. **Markdown prose** — Human-readable narrative explaining the design philosophy, usage rules, do's and don'ts, responsive behavior, and known gaps.
-
-## How to Use
-
-**With an AI coding agent:**
-```
-tell your agent: "Build a landing page using @path/to/brand.DESIGN.md — match the colors, typography, and spacing exactly."
-```
-
-**For reference:**
-Browse any file to understand how a brand approaches layout, typography, color, and component design.
+---
 
 ## Categories
 
-| Category | Count | Description |
-|----------|-------|-------------|
-| [SaaS / Product](design-systems/saas/) | 50 | Productivity tools, developer platforms, business software |
-| [E-Commerce / DTC](design-systems/ecommerce/) | 75 | Online retail, direct-to-consumer brands |
-| [AI / LLM](design-systems/ai-llm/) | 25 | AI platforms, language models, ML tools |
-| [Fintech](design-systems/fintech/) | 20 | Payments, banking, crypto, financial services |
-| [Automotive](design-systems/automotive/) | 15 | Car manufacturers, mobility brands |
-| [Consumer Tech](design-systems/consumer-tech/) | 25 | Social media, entertainment, lifestyle apps |
-| [Media / Editorial](design-systems/media-editorial/) | 20 | Publishing, journalism, content platforms |
-| [Health / Wellness](design-systems/health-wellness/) | 20 | Fitness, supplements, personal care |
+| Category | Count |
+|----------|-------|
+| [SaaS / Product](design-systems/saas/) | 50 |
+| [E-Commerce / DTC](design-systems/ecommerce/) | 75 |
+| [AI / LLM](design-systems/ai-llm/) | 25 |
+| [Fintech](design-systems/fintech/) | 20 |
+| [Automotive](design-systems/automotive/) | 15 |
+| [Consumer Tech](design-systems/consumer-tech/) | 25 |
+| [Media / Editorial](design-systems/media-editorial/) | 20 |
+| [Health / Wellness](design-systems/health-wellness/) | 20 |
 
-## Quality Standards
+See [INDEX.md](INDEX.md) for the full catalog of all 250 brands.
 
-Every file in this repo has been enriched beyond source material with:
+## Format
 
-- Brand-specific spacing/radius values (not template defaults)
-- Dark mode color tokens
-- Animation timing specifications
-- WCAG AA contrast verification
-- Live-site spot-checking for color/font accuracy
-- Honest "Known Gaps" documentation
+Every file has two sections:
+
+```
+---
+# YAML frontmatter — machine-readable tokens
+name: Brand Name
+colors:
+  primary: "#000000"
+  accent: "#FF0000"
+typography:
+  body:
+    fontFamily: "Inter"
+    fontSize: 16px
+---
+## Overview — human-readable prose
+## Colors
+## Typography
+## Layout
+## Components
+## Do's and Don'ts
+## Responsive Behavior
+## Known Gaps
+```
+
+## Usage
+
+**With AI agents** — reference a DESIGN.md file to generate brand-accurate UI:
+
+```
+Build a pricing page using @design-systems/saas/stripe.DESIGN.md
+— match Stripe's colors, typography, and spacing exactly.
+```
+
+**For reference** — browse any file to study how a brand approaches layout, color, typography, and component design.
+
+## Quality
+
+Every file is enriched beyond source material:
+
+- Brand-specific spacing/radii (not template defaults)
+- Dark mode color tokens with WCAG AA verification
+- Animation timing specs (duration, easing)
+- Live-site accuracy spot-checks
+- Honest Known Gaps documentation
 
 See [QUALITY.md](QUALITY.md) for methodology.
 
 ## Sources
 
-Designs are curated from multiple sources, enriched and validated:
-
 | Source | Used For | License |
 |--------|----------|---------|
-| Live website analysis | All categories | Fair use of public design |
-| [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | SaaS, AI, consumer tech | MIT — enhanced |
-| [awesome-design-md-ecommerce](https://github.com/xjli360/awesome-design-md-ecommerce) | E-commerce | MIT — enhanced |
-| [BrandColors](https://brandcolors.net/) | Color data | Public reference |
+| [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | SaaS, AI, consumer tech | MIT |
+| [awesome-design-md-ecommerce](https://github.com/xjli360/awesome-design-md-ecommerce) | E-commerce | MIT |
+| [BrandColors](https://brandcolors.net/) | Color data | Public |
+| Live site analysis | All categories | Fair use |
 
 ## License
 
-MIT — the design tokens in this repo describe publicly observable facts about brand interfaces. All trademarks belong to their respective owners.
+MIT — design tokens describe publicly observable facts about brand interfaces. All trademarks belong to their respective owners.
